@@ -1,0 +1,39 @@
+GREETINGS
+hello
+hi
+hey
+good morning
+good evening
+
+ABOUT BOT
+what is your name
+who are you
+who created you
+what can you do
+
+HELP
+help
+show commands
+available options
+how can you help me
+
+TIME
+time
+current time
+what time is it
+
+DATE
+date
+today's date
+current date
+
+THANKS
+thank you
+thanks
+great job
+
+FAREWELL
+bye
+goodbye
+see you later
+exit
